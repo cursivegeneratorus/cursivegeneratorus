@@ -1,16 +1,13 @@
-## Hi there 👋
+# Cursive Generator ✍️
 
-<!--
-**cursivegeneratorus/cursivegeneratorus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free online tool that turns any text into 30+ cursive and fancy font styles. Copy and paste them into Instagram, TikTok, Discord, X and more.
 
-Here are some ideas to get you started:
+🔗 **Try it:** [cursivegenerator.us](https://cursivegenerator.us/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Free tools
+- [Cursive Alphabet Chart](https://cursivegenerator.us/cursive-alphabet/)
+- [Cursive Signature Generator](https://cursivegenerator.us/cursive-signature-generator/)
+- [Cursive Worksheet Generator](https://cursivegenerator.us/cursive-worksheet-generator/)
+- [How to Write in Cursive](https://cursivegenerator.us/how-to-write-in-cursive/)
+
+No sign-up. Works on mobile and desktop.
